@@ -26,7 +26,7 @@ This project was completed as part of the laboratory course **Computer-aided Pro
 
 1. **Data understanding.** 1,309 bearings with manufacturer, lubricant, lubricant film height, two contamination counts, price, place of manufacture and a binary label `Function OK` (38.2% functional).
 2. **Data preparation.** Non-predictive and mostly empty columns are dropped, categorical columns are label-encoded, and missing numeric values (mainly lubricant film height) are filled with the median.
-3. **Modelling.** Decision Tree, k-Nearest Neighbours, Multi-Layer Perceptron and Gaussian Naive Bayes are trained on the same 80/20 split with a fixed random seed, so every model sees identical training and test data and the comparison is fair. Distance- and gradient-based models get standardised inputs.
+3. **Modelling.** Decision Tree, k-Nearest Neighbours, Multi-Layer Perceptron and Gaussian Naive Bayes are trained on the same 80/20 split with a fixed random seed, so every model sees identical training and test data and the comparison is fair. All models except the Decision Tree get standardised inputs.
 4. **Evaluation.** Test accuracy, confusion matrices, recall on faulty bearings, and 5-fold cross-validation for a more stable estimate.
 
 ## Warm-up: California Housing regression
