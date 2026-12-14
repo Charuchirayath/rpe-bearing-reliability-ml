@@ -1,0 +1,8 @@
+# Course dataset: keep it out of the public repository
+data/*.xlsx
+
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+.DS_Store
