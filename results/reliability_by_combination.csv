@@ -1,0 +1,7 @@
+Bearing manufacturer,Lubricant manufacturer,Total,OK,Reliability %
+Bearing manufacturer A,Lubricant manufacturer A,144,139,96.5
+Bearing manufacturer B,Lubricant manufacturer A,106,94,88.7
+Bearing manufacturer C,Lubricant manufacturer A,216,106,49.1
+Bearing manufacturer A,Lubricant manufacturer B,179,61,34.1
+Bearing manufacturer C,Lubricant manufacturer B,493,75,15.2
+Bearing manufacturer B,Lubricant manufacturer B,171,25,14.6

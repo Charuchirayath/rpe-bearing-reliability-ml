@@ -1,0 +1,5 @@
+Model,Test accuracy,5-fold CV accuracy,Missed failures (faulty predicted OK),Recall on faulty bearings
+Decision Tree,0.779,0.660 ± 0.091,21/144 (14.6%),0.854
+KNN,0.752,0.691 ± 0.099,22/144 (15.3%),0.847
+MLP,0.775,0.689 ± 0.102,12/144 (8.3%),0.917
+Naive Bayes,0.756,0.700 ± 0.121,25/144 (17.4%),0.826
